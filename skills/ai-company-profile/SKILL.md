@@ -1,15 +1,7 @@
 ---
 name: ai-company-profile
-description: Craft compelling B2B company profiles, capability decks, milestones, and case-study highlights. / Biên soạn hồ sơ năng lực doanh nghiệp chuyên nghiệp phục vụ chào hàng và đối tác.
-metadata:
-  title: AI Company Profile
-  group: Global Bilingual
-  target_users: SMEs, Agencies, B2B Brands / Doanh nghiệp, Agency
-  menu_categories:
-    - Business
-    - Documents
-    - Marketing
-  version: "1.0.0"
+description: >-
+  Use when applying AI Company Profile: Craft compelling B2B company profiles, capability decks, milestones, and case-study highlights. / Biên soạn hồ sơ năng lực doanh nghiệp chuyên nghiệp phục vụ chào hàng và đối tác.
 ---
 
 # AI Company Profile
