@@ -1,7 +1,7 @@
 ---
 name: ai-company-profile
 description: >-
-  Use when applying AI Company Profile: Craft compelling B2B company profiles, capability decks, milestones, and case-study highlights. / Biên soạn hồ sơ năng lực doanh nghiệp chuyên nghiệp phục vụ chào hàng và đối tác.
+  Use when you need to craft compelling B2B company profiles, capability decks, milestones, and case-study highlights | Kích hoạt khi cần biên soạn hồ sơ năng lực doanh nghiệp chuyên nghiệp phục vụ chào hàng và đối tác.
 ---
 
 # AI Company Profile
